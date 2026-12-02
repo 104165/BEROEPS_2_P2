@@ -1,2 +1,2 @@
 <?php
- echo "FUCK YOU!";
+ echo "ILL YOU!";
